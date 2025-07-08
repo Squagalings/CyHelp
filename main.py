@@ -4,7 +4,7 @@ cybersecurityBirthYear = 1970
 #Greets user
 print("Hello! I'm CyHelp.")
 print("What's your name?")
-print()
+# print()
 userName=input("\n")
 print(userName)
 
