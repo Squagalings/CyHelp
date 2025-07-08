@@ -1,9 +1,10 @@
 #CyHelp Starter Code
-
+cybersecurityBirthYear = 1970
 
 #Greets user
 print("Hello! I'm CyHelp.")
-
+userName = input("What's your name?\n")
+print(userName)
 
 #Recounts start of Cybersecurity
 
@@ -16,9 +17,14 @@ input("Press enter to continue.\n")
 #Describes Cybersecurity
 print("Cybersecurity refers to the practices that people use to protect computer systems and networks from digital threats.")
 print("These people can be government, nations, companies, community, organizations, and individuals.")
+print("\n")
+
+
 
 #Introduces CIA Triad
 print("The CIA Triad is the model used to discuss cybersecurity. CIA stands for (add text here)")
+
+
 
 
 #Explains pillars of CIA Triad
