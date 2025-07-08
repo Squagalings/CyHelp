@@ -3,8 +3,7 @@ cybersecurityBirthYear = 1970
 
 #Greets user
 print("Hello! I'm CyHelp.")
-print("What's your name?\n")
-userName = input()
+userName = input("What's your name?\n")
 print(userName)
 
 #Recounts start of Cybersecurity
